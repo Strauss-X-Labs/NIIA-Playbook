@@ -1,6 +1,6 @@
 ---
 name: pf-gate-recommendation
-description: "מנסח טיוטת מסמך המלצה לשער — עד עמוד אחד, עם המלצה למעבר או אי-מעבר ונימוק לכל תנאי של השער — כשמעבר בשער מובא להחלטת Head of NIIA. Use when a gate passage (threshold-gate rejection, exit gate G, or any later gate decided by Head of NIIA) goes to Head of NIIA for decision. Hebrew triggers: מסמך המלצה לשער, המלצה ל-Head of NIIA, מעבר שער, עובר או לא עובר, שער יציאה, הכרעת פסילה. Drafts only — the recommendation belongs to the Domain Lead or Mission Lead who adopts and signs it; an unsigned memo is never brought to decision."
+description: "מנסח טיוטת מסמך המלצה לשער — עד עמוד אחד, עם המלצה למעבר או אי-מעבר ונימוק לכל תנאי של השער — כשמעבר בשער מובא להחלטת Head of NIIA. Use when a gate passage (threshold-gate rejection, exit gate G, or any later gate decided by Head of NIIA) goes to Head of NIIA for decision. Hebrew triggers: מסמך המלצה לשער, המלצה ל-Head of NIIA, מעבר שער, עובר או לא עובר, שער יציאה, הכרעת פסילה, מעבר לשלב 3, אישור שותף מקצועי. Drafts only — the recommendation belongs to the Domain Lead or Mission Lead who adopts and signs it; an unsigned memo is never brought to decision."
 metadata:
   stage: חוצה-שלבים
   sub_process: A,G
@@ -8,7 +8,7 @@ metadata:
   archetype: ניסוח
   raci: R
   status: חדש
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # מנסח מסמך המלצה לשער
@@ -25,6 +25,7 @@ metadata:
 |---|---|---|
 | **שערי הסף — הכרעת פסילה** | אחרי ש-[`pf-threshold-gate`](../pf-threshold-gate/SKILL.md) החזיר `reject` | Domain Lead |
 | **שער היציאה (G)** | אחרי ריצה 2 של הניקוד, לפני האישור | Domain Lead |
+| **מעבר מהגדרת המיזם לשלב 3** *(נוסף 01.12.2026)* | בסוף ה-Roadshow, אחרי חתימת השותף על התחייבויות הסף | Mission Lead |
 | **שער אחר** שהוגדר בעתיד כהחלטת Head of NIIA | לפי מסמך השלב | הגורם שמוביל את השלב (בדרך כלל Mission Lead) |
 
 **⛔ לא רץ על:** ג'וקר · החזרת בעיה שנפסלה למשפך · בחירת חלופה לחקר הבעיה. אלה החלטות, לא שערי מעבר.
@@ -36,7 +37,7 @@ metadata:
 | הקלט | מי מספק |
 |---|---|
 | כרטיס הבעיה (ובשלב 02 ואילך — גם כרטיס המיזם) | המערכת |
-| **תוצאות הבדיקה של תנאי השער** — פלט `pf-threshold-gate` בשערי הסף · תיק האישור של ריצה 2 בשער G | הסוכן שבדק את השער |
+| **תוצאות הבדיקה של תנאי השער** — פלט `pf-threshold-gate` בשערי הסף · תיק האישור של ריצה 2 בשער G · בשער המעבר לשלב 3: התחייבויות הסף החתומות, וההמלצה על האחריות לביצוע | הסוכן שבדק את השער |
 | שם הממליץ | האדם המפעיל |
 
 ### רשות — מעשיר, והיעדרו מדווח
@@ -50,6 +51,7 @@ metadata:
 | מבנה המסמך ותנאי השער לפי סוג השער | [תבנית מסמך המלצה לשער](../../../06-כלים-ותבניות/מסמך-המלצה-לשער-תבנית.md) |
 | תנאי שערי הסף | [שערי הסף](../../../01-מפעל-הבעיות/שערי-הסף.md) |
 | תנאי שער היציאה | [עיצוב G](../../../08-ארכיטקטורת-המימוש/01-מפעל-הבעיות/G-שער-יציאה.md) |
+| תנאי שער המעבר לשלב 3 | [Roadshow — Gate](../../../02-הגדרת-המיזם/05-roadshow-ובחירת-שותפים.md#gate--מעבר-לשלב-3-mvp-ו-pov) |
 
 ## תנאי כניסה
 
@@ -104,7 +106,8 @@ metadata:
 ## שרשור
 
 **לפניו:** [`pf-threshold-gate`](../pf-threshold-gate/SKILL.md) (הכרעת פסילה) · [`pf-approval-dossier`](../pf-approval-dossier/SKILL.md) (שער G — המסמך מונח על התיק כעמוד שער)
-**אחריו:** החלטת Head of NIIA → [`pf-decision-logging`](../pf-decision-logging/SKILL.md) · בשער G: [`pf-handoff-package`](../pf-handoff-package/SKILL.md)
+**לפניו (שער המעבר לשלב 3):** [`md-partner-mapping`](../md-partner-mapping/SKILL.md) והחתימה מול השותף
+**אחריו:** החלטת Head of NIIA → [`pf-decision-logging`](../pf-decision-logging/SKILL.md) · בשער G: [`pf-handoff-package`](../pf-handoff-package/SKILL.md) · בשער המעבר לשלב 3: [`dv-solution-refresh`](../dv-solution-refresh/SKILL.md) (פתיחת 3.1)
 
 ## רקע בוויקי
 
