@@ -7,7 +7,7 @@ metadata:
   mode: לפני
   raci: R
   status: חדש
-  version: 2.3.0
+  version: 2.3.1
 ---
 
 # סוכן שערי סף
@@ -75,6 +75,7 @@ metadata:
 | עובר | [`pf-scoring-eligibility`](../pf-scoring-eligibility/SKILL.md) |
 | נפסל | **הצעת פסילה להכרעת Head of NIIA** — הבעיה חוזרת למאגר עם תיוג סיבה, לא נמחקת |
 | ממתין | תיוג **"ממתינה להעמקה"** (שלב: שערי סף) + **התראה מיידית ל-Domain Lead** של האזור עם רשימת החסרים (`missing_information`) ו-`return_condition` + מסלול השלמה; מעקב ב-[`pf-funnel-review`](../pf-funnel-review/SKILL.md) |
+| **הגשת צוות (מקור 30), כל הכרעה** | בנוסף ליעד: **עדכון סטטוס למגיש** — ההכרעה, ובממתין גם שאלות ההשלמה (שהמגיש עשוי לענות עליהן). בעובר, האישור מנותב לפי [`pf-problem-classification`](../pf-problem-classification/SKILL.md) — ל-Head of NIIA כשהמגיש הוא ה-Domain Lead |
 
 ## גבולות — מה הסוכן לעולם לא עושה
 
