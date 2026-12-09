@@ -2,9 +2,10 @@
 name: pf-index
 description: "מפת-על ונקודת כניסה לכל סוכני מפעל הבעיות (Problem Factory) בכור ההאצה. Use this skill FIRST whenever the user asks about running, orchestrating, or choosing between Problem Factory agents, or asks a general question about the problem-intake pipeline without naming a specific step. Hebrew triggers: מפעל הבעיות, כור האצה, אילו סוכנים יש, איזה סוכן מתאים, הרצת הצינור, מפת סוכנים. Do NOT use for a task that clearly belongs to one named sub-agent — invoke that skill directly."
 metadata:
+  archetype: מצביע
   stage: 01-מפעל-הבעיות
   role: index
-  version: 1.2.0
+  version: 1.2.1
 ---
 
 # מפעל הבעיות — מפת סוכנים ונקודת כניסה

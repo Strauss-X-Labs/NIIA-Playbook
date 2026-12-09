@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SKILLS = os.path.normpath(os.path.join(HERE, '..', '..', '.claude', 'skills'))
 
 # מי לא מקבל פרומפט: אינדקסים ומצביעים טהורים (הלוגיקה חיה במקור)
-SKIP = {'pf-index', 'md-index', 'md-parameter-registry', 'md-decision-logging', 'md-expert-suggestions'}
+SKIP = {'pf-index', 'md-index', 'dv-index', 'sc-index', 'md-parameter-registry', 'md-decision-logging', 'md-expert-suggestions'}
 
 META_RULES = """## כללי-על החלים תמיד
 

@@ -5,7 +5,7 @@ metadata:
   archetype: מצביע
   stage: 02-הגדרת-המיזם
   role: index
-  version: 2.1.1
+  version: 2.1.2
 ---
 
 # הגדרת המיזם — מפת סוכנים ונקודת כניסה
@@ -91,6 +91,18 @@ metadata:
 | לתעד החלטה | [`md-decision-logging`](../md-decision-logging/SKILL.md) |
 | לפתוח כרטיס מיזם | ⬜ **אנושי** — [תבנית](../../../06-כלים-ותבניות/כרטיס-מיזם-תבנית.md) |
 | להרכיב Mission Squad | [`md-expert-suggestions`](../md-expert-suggestions/SKILL.md) |
+
+## ↪️ סוכני השלב שחוזרים בשלב 3
+
+חלק מהסוכנים כאן רצים גם ב[שלב 3 · MVP ו-POV](../dv-index/SKILL.md) — ישירות או דרך מצביע `dv-*`. **הלוגיקה נשארת כאן; שינוי בהם משפיע על שני השלבים.**
+
+| סוכן | איך הוא חוזר בשלב 3 |
+|---|---|
+| [`md-output-review`](../md-output-review/SKILL.md) | ישירות — עקביות מול תוצרים קודמים (החלטת הפתרון, הקונספט, מבנה הניסוי) |
+| [`md-decision-logging`](../md-decision-logging/SKILL.md) | ישירות — תיעוד כל הכרעה בשלב |
+| [`md-data-validation`](../md-data-validation/SKILL.md) · [`md-ai-fit`](../md-ai-fit/SKILL.md) · [`md-market-scan`](../md-market-scan/SKILL.md) | ישירות — לפי הצורך |
+| [`md-budget-analysis`](../md-budget-analysis/SKILL.md) | דרך המצביע `dv-budget-analysis` |
+| [`md-canvas-prefill`](../md-canvas-prefill/SKILL.md) · [`md-canvas-merge`](../md-canvas-merge/SKILL.md) | דרך המצביע `dv-canvas-update` |
 
 ## ⬜ איפה אין AI כלל — וזו החלטה
 
