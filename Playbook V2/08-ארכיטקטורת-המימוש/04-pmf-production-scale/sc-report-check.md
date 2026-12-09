@@ -31,7 +31,7 @@
    ב7  משך          elapsed_weeks מול "משך השלב" במפת הדרכים                 כל תת-שלב
    ב8  דגלים        open_flags מתיק המסירה: בעלים, מועד, באיחור             כל תת-שלב
    ב9  השקה         launched_at לפני checklist מלא → "תנאי חזרה"             4.1 ואילך
-   ב10 שחיקה        מול closure.final_measured ומול היעד · אותו source       אחרי הסיום (kind: erosion)
+   ב10 שחיקה        מול היעד ומול final_measured · אותו source → נשחק מכנית / אזור ביניים   אחרי הסיום
 
 פלט  →  check_path בדיווח  →  בעל המפתח · pf-gate-recommendation · הפורום
 ```
