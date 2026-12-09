@@ -37,8 +37,8 @@
 | [`sc-handoff-package`](sc-handoff-package.md) | 📊 ריכוז | 🟣 אחרי | אורז את [תיק המסירה](../../06-כלים-ותבניות/תיק-מסירה-לשותף-תבנית.md) כאינדקס קישורים, ומעדכן אותו במעבר ל-4.2. מסמן "בכפוף" בלי תנאים כתובים | Mission Lead |
 | [`sc-launch-readiness`](sc-launch-readiness.md) | ✅ בדיקה | 🟢 משוב | בודק **קיום** של [האישורים לפני השקה](../../04-pmf-production-scale/01-production-mvp.md#אישורים-לפני-השקה), לא את תוכנם: הרשימה הקבועה, בדיקת המסלול החלופי ורמת הסיכון | Mission Lead |
 | [`sc-report-check`](sc-report-check.md) | ✅ בדיקה | 🟢 משוב | בודק כל דיווח תקופתי מול השדות הקפואים: ארבעת הממדים, שני מבחני ה-PMF, ה-Impact מול ה-Baseline, חריגה ממשך השלב, דגלים פתוחים והפעלות של המסלול החלופי | בעל המפתח בתת-השלב |
-| `sc-pmf-signal` | 📊 ריכוז | 🟣 אחרי | מקבץ את התשובות הפתוחות בסקר ה-PMF לפי קבוצת המשיבים, ומזין את סבב ה-Lean UX של השותף | השותף מקבל, ה-Domain Lead רואה |
-| `sc-erosion-check` | ✍️ ניסוח | 🟣 אחרי | במועד [בדיקת השחיקה](../../04-pmf-production-scale/03-scale-for-impact.md#איך-מיזם-מסתיים--ומה-קורה-אחריו): מנסח לשותף את בקשת המדידה, ואם יש שחיקה — טיוטת הגשה למפעל הבעיות כמקור 30 | Domain Lead |
+| [`sc-pmf-signal`](sc-pmf-signal.md) | 📊 ריכוז | 🟣 אחרי | מקבץ את התשובות הפתוחות בסקר ה-PMF לפי קבוצת האכזבה, סופר שיעור מענה, ומזין את סבב ה-Lean UX של השותף | השותף מקבל, ה-Domain Lead רואה |
+| [`sc-erosion-check`](sc-erosion-check.md) | ✍️ ניסוח | 🟣 אחרי | אחרי ש-Domain Lead קבע ש[מדד Impact נשחק](../../04-pmf-production-scale/03-scale-for-impact.md#איך-מיזם-מסתיים--ומה-קורה-אחריו): טיוטת הגשה למפעל הבעיות כמקור 30. התזכורת מכנית וההשוואה ב-`sc-report-check` | Domain Lead |
 | `dv-experiment-design` *(הרחבה)* | ✍️ ניסוח | 🔵 לפני | מצב נוסף: תכנון [פריסה מדורגת וקבוצת השוואה](../../04-pmf-production-scale/03-scale-for-impact.md#מול-מה-מודדים--baseline-וייחוס) ל-4.3 | בעל המפתח |
 
 **כבר מעודכנים ולא ייבנו מחדש:** [`pf-gate-recommendation`](../../.claude/skills/pf-gate-recommendation/SKILL.md) 1.2.0 (שערי 4.2–4.3) · [`pf-funnel-review`](../../.claude/skills/pf-funnel-review/SKILL.md) 1.2.0 (מדדי שלב 4) · [`dv-roadmap-drafting`](../../.claude/skills/dv-roadmap-drafting/SKILL.md) 1.1.0 (הספים נקבעים כבר בשלב 3). תיעוד ההכרעות — מצביע `sc-*` ל-`decision-logging`, כמו בשלב 3.
@@ -72,7 +72,7 @@
 2. 🟡 **מודל נתונים לשלב 4 — מוצע:** [סכמת שלב 4](סכמת-שלב-4.md) — תיק מסירה, סנכרון, הדיווח התקופתי כישות `R-nnn`, שלושת השדות הקפואים וסיום.
 3. 🟡 **`sc-report-check` — עיצוב מוצע:** [עיצוב](sc-report-check.md) — תשע בדיקות עצמאיות, ארבעה חיוויים, בלי מסקנה מצרפית. הבא: SKILL.md ובדיקה עיוורת על שלושה דיווחים בדויים.
 4. 🟡 **[`sc-handoff-package`](sc-handoff-package.md) — עיצוב מוצע** · 🟡 **[`sc-launch-readiness`](sc-launch-readiness.md) — עיצוב מוצע** — לפני שהמיזם הראשון מגיע לשער היציאה מה-POV.
-5. **`sc-pmf-signal` ו-`sc-erosion-check`** — אחרי שמיזם אמיתי נכנס ל-4.2.
+5. 🟡 **[`sc-pmf-signal`](sc-pmf-signal.md) ו-[`sc-erosion-check`](sc-erosion-check.md) — עיצוב מוצע.** הבנייה — אחרי שמיזם אמיתי נכנס ל-4.2.
 
 ## שיטת העבודה
 
@@ -80,4 +80,4 @@
 
 ## קישורים
 
-[הפרק במתודולוגיה](../../04-pmf-production-scale/README.md) · [אחריות, מסירה וליווי](../../04-pmf-production-scale/אחריות-מסירה-וליווי.md) · [מפת נגיעות ה-AI](מפת-נגיעות-ai.md) · [סכמת שלב 4](סכמת-שלב-4.md) · [`sc-report-check`](sc-report-check.md) · [`sc-handoff-package`](sc-handoff-package.md) · [`sc-launch-readiness`](sc-launch-readiness.md) · [חוזה הסוכן](../00-חוזה-הסוכן.md) · [מודל הנתונים](../00-מודל-הנתונים.md) · [שלב 03 — לדוגמה](../03-mvp-poc/README.md)
+[הפרק במתודולוגיה](../../04-pmf-production-scale/README.md) · [אחריות, מסירה וליווי](../../04-pmf-production-scale/אחריות-מסירה-וליווי.md) · [מפת נגיעות ה-AI](מפת-נגיעות-ai.md) · [סכמת שלב 4](סכמת-שלב-4.md) · [`sc-report-check`](sc-report-check.md) · [`sc-handoff-package`](sc-handoff-package.md) · [`sc-launch-readiness`](sc-launch-readiness.md) · [`sc-pmf-signal`](sc-pmf-signal.md) · [`sc-erosion-check`](sc-erosion-check.md) · [חוזה הסוכן](../00-חוזה-הסוכן.md) · [מודל הנתונים](../00-מודל-הנתונים.md) · [שלב 03 — לדוגמה](../03-mvp-poc/README.md)
