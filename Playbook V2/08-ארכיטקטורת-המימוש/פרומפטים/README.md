@@ -37,7 +37,7 @@ flowchart LR
 
 | הסוכן | הסיבה |
 |---|---|
-| `pf-index` · `md-index` | אינדקסים — מנתבים בין סוכנים, אין להם משימה משלהם |
+| `pf-index` · `md-index` · `dv-index` | אינדקסים — מנתבים בין סוכנים, אין להם משימה משלהם |
 | `md-parameter-registry` · `md-decision-logging` · `md-expert-suggestions` | **מצביעים** — הלוגיקה חיה בגרסת ה-`pf-`. השתמשו בפרומפט של המקור |
 
 ## כללי-העל שנוספו לכל פרומפט

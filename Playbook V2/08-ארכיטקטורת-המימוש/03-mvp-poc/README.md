@@ -40,6 +40,8 @@
 
 **אומדן:** ~13-14 סוכנים *(תוקן מ-8-10 אחרי 3.2)* · קידומת `dv-*` · רובם ניסוח, ריכוז ובדיקה. **אין מנחים** — המתודולוגיה אינה מכתיבה סדנאות.
 
+**נקודת כניסה:** [`dv-index`](../../.claude/skills/dv-index/SKILL.md) — מפת הסוכנים של השלב וטבלת בחירה מהירה *(נוסף 09.12.2026)*
+
 **סוכני 3.1:** [`dv-solution-refresh`](../../.claude/skills/dv-solution-refresh/SKILL.md) · [`dv-startup-scan`](../../.claude/skills/dv-startup-scan/SKILL.md) · [`dv-budget-analysis`](../../.claude/skills/dv-budget-analysis/SKILL.md) *(מצביע)* · [`dv-decision-drafting`](../../.claude/skills/dv-decision-drafting/SKILL.md)
 
 **סוכני 3.2:** [`dv-canvas-update`](../../.claude/skills/dv-canvas-update/SKILL.md) *(מצביע)* · [`dv-concept-drafting`](../../.claude/skills/dv-concept-drafting/SKILL.md) · [`dv-mvp-question-drafting`](../../.claude/skills/dv-mvp-question-drafting/SKILL.md) · [`dv-mvp-question-check`](../../.claude/skills/dv-mvp-question-check/SKILL.md) · [`dv-architecture-drafting`](../../.claude/skills/dv-architecture-drafting/SKILL.md) · [`dv-architecture-review`](../../.claude/skills/dv-architecture-review/SKILL.md)
