@@ -1,6 +1,6 @@
 # פרומפטים — גרסה ניידת של הסוכנים
 
-> 53 פרומפטים, אחד לכל סוכן מהותי — 19 `pf` · 20 `md` · 14 `dv`. *(הספירה עודכנה 09.12.2026 לפי פלט `export.py`)* **נגזרים מה-Skills — לא נערכים כאן.**
+> 54 פרומפטים, אחד לכל סוכן מהותי — 20 `pf` · 20 `md` · 14 `dv`. *(הספירה עודכנה 13.12.2026 לפי פלט `export.py`)* **נגזרים מה-Skills — לא נערכים כאן.**
 > נוצרו בעקבות משוב הצוות המיישם, 03.09.2026. **יוצאו מחדש 18.09.2026** — הגרסה הקודמת הייתה מיושנת מול הסקילים.
 
 ## ⛔ מקור אמת אחד
@@ -59,6 +59,7 @@ flowchart LR
 |---|---|
 | סריקת מקורות | [pf-source-scanning](pf-source-scanning.md) |
 | ניתוח תוכן | [pf-content-analysis](pf-content-analysis.md) |
+| תיקוף הגשה ידנית *(מוצע)* | [pf-manual-problem-validation](pf-manual-problem-validation.md) |
 | סיווג בעיה | [pf-problem-classification](pf-problem-classification.md) |
 | שערי סף | [pf-threshold-gate](pf-threshold-gate.md) |
 | מבחן ניקוד | [pf-scoring-eligibility](pf-scoring-eligibility.md) |

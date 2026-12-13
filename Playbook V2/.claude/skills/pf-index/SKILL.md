@@ -5,7 +5,7 @@ metadata:
   archetype: מצביע
   stage: 01-מפעל-הבעיות
   role: index
-  version: 1.2.1
+  version: 1.3.0
 ---
 
 # מפעל הבעיות — מפת סוכנים ונקודת כניסה
@@ -23,6 +23,7 @@ metadata:
 
 ```
 A. הזנה וסיווג      pf-source-scanning → pf-content-analysis → pf-problem-classification → pf-threshold-gate
+                    (הגשת צוות, מקור 30: pf-content-analysis → pf-manual-problem-validation → pf-problem-classification — מוצע)
                     (פסילה → pf-approval-dossier + pf-gate-recommendation → Head of NIIA)
 B. תיעדוף וניקוד    pf-scoring-eligibility → pf-problem-scoring → pf-escalation-triggers → pf-approval-dossier
 C. תיעדוף דינמי     pf-score-refresh (מריץ מחדש את B על כרטיס קיים)
@@ -50,6 +51,7 @@ G. שער יציאה        pf-approval-dossier (ריצה 2) + pf-gate-recommend
 |---|---|---|
 | לסרוק מקור מידע חדש | [`pf-source-scanning`](../pf-source-scanning/SKILL.md) | לפני |
 | לנתח פריט גולמי שנאסף | [`pf-content-analysis`](../pf-content-analysis/SKILL.md) | לפני |
+| לתקף בעיה שאיש צוות הזין ידנית מול גרף הידע | [`pf-manual-problem-validation`](../pf-manual-problem-validation/SKILL.md) *(מוצע)* | לפני |
 | להחליט: בעיה חדשה או עדכון? | [`pf-problem-classification`](../pf-problem-classification/SKILL.md) | לפני |
 | לבדוק אם בעיה עומדת בשערי הסף | [`pf-threshold-gate`](../pf-threshold-gate/SKILL.md) | לפני |
 | לבדוק אם כרטיס בשל לניקוד | [`pf-scoring-eligibility`](../pf-scoring-eligibility/SKILL.md) | לפני |
