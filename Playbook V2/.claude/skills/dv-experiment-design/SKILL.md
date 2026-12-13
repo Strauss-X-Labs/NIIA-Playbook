@@ -1,13 +1,13 @@
 ---
 name: dv-experiment-design
-description: "מנסח את מבנה ניסוי ה-POV — סביבה, טכנולוגיה, תפעול, רגולציה, דאטה ומדידה — נגזר משאלת ה-MVP המאומצת, מה-Architecture Doc ומתוצרי בדיקת הדאטה. Use at the start of MVP development (stage 3.4), before the team builds the MVP and the test environment, so the build targets the experiment of proof-of-value (stage 3.5), to draft the experiment plan a human adopts. Hebrew triggers: מבנה הניסוי, תכנון POV, סביבת הניסוי, הוכחת ערך, דרישות לניסוי, מה צריך כדי לבדוק. The success criterion is copied from the MVP question, frozen — the agent designs how to measure it, never what it is."
+description: "מנסח את מבנה ניסוי ה-POV — סביבה, טכנולוגיה, תפעול, רגולציה, דאטה ומדידה — נגזר משאלת ה-MVP המאומצת, מה-Architecture Doc ומתוצרי בדיקת הדאטה. Use at the start of MVP development (stage 3.4), before the team builds the MVP and the test environment, so the build targets the experiment of proof-of-value (stage 3.5), to draft the experiment plan a human adopts. Hebrew triggers: מבנה הניסוי, תכנון POV, סביבת הניסוי, הוכחת ערך, דרישות לניסוי, מה צריך כדי לבדוק. Second mode (proposed, stage 4.3): plans a staggered rollout with a comparison group before Scale. Hebrew triggers for it: פריסה מדורגת, קבוצת השוואה, ייחוס, שינוי שנגרם. The success criterion (or the Impact metric) is copied, frozen — the agent designs how to measure it, never what it is."
 metadata:
   stage: 03-mvp-poc
-  substage: "3.5"
+  substage: "3.5 · 4.3"
   mode: לפני
   archetype: ניסוח
   raci: R
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # מנסח מבנה הניסוי
@@ -98,6 +98,28 @@ metadata:
 ## שרשור
 
 **לפניו:** Gate 3.3 · **אחריו:** [`md-output-review`](../md-output-review/SKILL.md) → ⬜ אימוץ → ⬜ **הצוות בונה ומריץ** → [`dv-pov-dossier`](../dv-pov-dossier/SKILL.md)
+
+## מצב ב׳ · פריסה מדורגת וקבוצת השוואה ל-4.3 *(מוצע, 1.1.0)*
+
+> מתרגם את [הייחוס ב-4.3](../../../04-pmf-production-scale/03-scale-for-impact.md#מול-מה-מודדים--baseline-וייחוס). אותו עיקרון: **מתכנן איך למדוד, לא מה.** מדד ה-Impact וה-Baseline קפואים.
+
+**טריגר:** ידני — בעל מפתח מדדי ה-Impact, לפני הפריסה ב-4.3.
+
+| חובה — חוסר = עצירה | רשות | ידע |
+|---|---|---|
+| כרטיס המיזם — `impact_baseline_frozen` · שלב ה-Scale במפת הדרכים, כולל [עמודת קבוצת ההשוואה](../../../03-mvp-poc/03-מפת-הדרכים-ו-gtm.md#מדדים-ומדידה-בשלב-ה-scale--impact-וקבוצת-השוואה) | תוכנית הפריסה של השותף | [4.3 — Baseline וייחוס](../../../04-pmf-production-scale/03-scale-for-impact.md#מול-מה-מודדים--baseline-וייחוס) |
+
+**תנאי כניסה:** `impact_baseline_frozen` מלא — אחרת **עצור:** "אין Baseline קפוא — אין מול מה להשוות".
+
+```
+- [ ] 1. העתק את מדד ה-Impact וה-Baseline הקפוא — מילה במילה
+- [ ] 2. הצע יחידות פריסה (אזורים · אוכלוסיות · יחידות) מתוך תוכנית הפריסה — לא ממציא יחידות
+- [ ] 3. הצע סדר: מי מקבל קודם, ומי משמש קבוצת השוואה בינתיים · אותו מדד, אותו מקור נתונים
+- [ ] 4. אם אי אפשר (פריסה ארצית בבת אחת, חובה חוקית, שיקול אתי) — נסח את הסיבה, וסמן claim = "שינוי שנמדד"
+- [ ] 5. עצור בשער אימוץ אנושי — בעל המפתח
+```
+
+**פלט:** הצעה ל-`scale.rollout` (`staggered`, `comparison_group`) ו-`claim` נגזר. **גבולות:** לא משנה מדד או Baseline · לא מכריע בשיקול אתי או חוקי — מסמן אותו לאדם · לא מבטיח סיבתיות כשאין קבוצת השוואה.
 
 ## רקע בוויקי
 

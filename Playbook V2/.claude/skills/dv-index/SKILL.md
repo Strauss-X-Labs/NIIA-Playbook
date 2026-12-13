@@ -5,7 +5,7 @@ metadata:
   archetype: מצביע
   stage: 03-mvp-poc
   role: index
-  version: 1.0.1
+  version: 1.0.2
 ---
 
 # MVP ו-POV — מפת סוכנים ונקודת כניסה
@@ -72,14 +72,14 @@ metadata:
 | 3.2 | לבדוק Architecture Doc (7 מבחנים) | [`dv-architecture-review`](../dv-architecture-review/SKILL.md) |
 | 3.3 | למלא מראש מפת דרכים (שלבים 0-4 × 13 מרכיבים) | [`dv-roadmap-drafting`](../dv-roadmap-drafting/SKILL.md) |
 | 3.3 | לבדוק מפת דרכים (6 מבחנים) | [`dv-roadmap-check`](../dv-roadmap-check/SKILL.md) — ההסכמה של כל השותפים ⬜ אנושית |
-| 3.4 | לנסח מבנה ניסוי POV — **בתחילת 3.4**, לפני הבנייה | [`dv-experiment-design`](../dv-experiment-design/SKILL.md) |
+| 3.4 | לנסח מבנה ניסוי POV — **בתחילת 3.4**, לפני הבנייה | [`dv-experiment-design`](../dv-experiment-design/SKILL.md) · מצב ב׳ — פריסה מדורגת ל-4.3 *(מוצע)* |
 | 3.4 | לבנות את ה-MVP | ⬜ **אין סוכן** — הבנייה אנושית (הנחה 3) |
 | 3.5 | להריץ את ה-POV | ⬜ **אנושי** — אף סוכן |
 | 3.5 | לארוז תוצאות לתיק הכרעה | [`dv-pov-dossier`](../dv-pov-dossier/SKILL.md) — הקריטריון קפוא, ה-decider ⬜ פוסק |
 | כל השלב | משוב מעוגן בראיה על תוצר (עקביות מול תוצרים קודמים) | [`md-output-review`](../md-output-review/SKILL.md) |
 | כל השלב | לבדוק דאטה / התאמת AI / תקדימים | [`md-data-validation`](../md-data-validation/SKILL.md) · [`md-ai-fit`](../md-ai-fit/SKILL.md) · [`md-market-scan`](../md-market-scan/SKILL.md) |
 | כל השלב | לתעד החלטה | [`md-decision-logging`](../md-decision-logging/SKILL.md) |
-| יציאה | לארוז תיק מסירה לשלב 4 | `sc-handoff-package` — ⚠️ **מתוכנן, טרם נבנה** ([עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-handoff-package.md)) |
+| יציאה | לארוז תיק מסירה לשלב 4 | [`sc-handoff-package`](../sc-handoff-package/SKILL.md) — 🟡 מוצע · נקודת הכניסה לשלב 4: [`sc-index`](../sc-index/SKILL.md) |
 
 ## ⬜ איפה אין AI כלל — וזו החלטה
 

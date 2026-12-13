@@ -1,18 +1,18 @@
 ---
 name: sc-index
-description: "מפת-על ונקודת כניסה לסוכני שלב Production, PMF ו-Scale for Impact (שלב 4) בכור ההאצה. מוצע — רוב סוכני השלב מתוכננים וטרם נבנו. Use FIRST when asked about running or choosing between stage-04 agents, or about AI support after the POV exit gate, without naming a specific step. Hebrew triggers: שלב 4, Production, PMF, Scale for Impact, דיווח תקופתי, תיק מסירה לשותף, שחיקת Impact, איזה סוכן בשלב 4, מפת סוכנים שלב 4, סוכני sc. Do NOT use when the task clearly belongs to one named agent — invoke that one directly."
+description: "מפת-על ונקודת כניסה לסוכני שלב Production, PMF ו-Scale for Impact (שלב 4) בכור ההאצה. מוצע — חמשת סוכני השלב נבנו 13.12.2026, ממתינים לאישור מתודולוגיית פרק 4. Use FIRST when asked about running or choosing between stage-04 agents, or about AI support after the POV exit gate, without naming a specific step. Hebrew triggers: שלב 4, Production, PMF, Scale for Impact, דיווח תקופתי, תיק מסירה לשותף, שחיקת Impact, איזה סוכן בשלב 4, מפת סוכנים שלב 4, סוכני sc. Do NOT use when the task clearly belongs to one named agent — invoke that one directly."
 metadata:
   archetype: מצביע
   stage: 04-pmf-production-scale
   role: index
-  version: 0.1.0
+  version: 1.0.0
 ---
 
 # Production, PMF ו-Scale — מפת סוכנים ונקודת כניסה
 
 מסמכי העיצוב: `08-ארכיטקטורת-המימוש/04-pmf-production-scale/`. הקובץ הזה מנתב בלבד.
 
-> 🟡 **מוצע — שלד.** תכנון השלב טרם אושר ו**חמשת סוכני `sc-*` טרם נבנו.** כל שורה מסומנת: ✅ קיים ורץ · ⚠️ מתוכנן, טרם נבנה. כשסוכן נבנה — מעדכנים את השורה שלו לקישור ל-SKILL.md ומעלים גרסה.
+> 🟡 **מוצע.** חמשת סוכני `sc-*` ומצב 4.3 של `dv-experiment-design` **נבנו 13.12.2026**, לבקשת המכון, לפני אישור מתודולוגיית פרק 4. 🟡 = נבנה, מוצע · ✅ = קיים ומאושר. כל שינוי במתודולוגיה → עדכון הסקיל וייצוא מחדש. לפני שימוש על מיזם אמיתי — בדיקה עיוורת לכל סוכן, כמו בעיצוב.
 
 ## ⚠️ זה שלב אחר משלושת קודמיו
 
@@ -36,9 +36,9 @@ metadata:
 
 | מצב | מתי | מי |
 |---|---|---|
-| 🔵 **לפני** | לפני פריסה | `dv-experiment-design` *(הרחבה ל-4.3 — ⚠️ מתוכננת)* |
-| 🟢 **בדיקה** | דיווח או אישורים הגיעו | `sc-launch-readiness` ⚠️ · `sc-report-check` ⚠️ |
-| 🟣 **אחרי** | מעבר, סקר או הכרעה | `sc-handoff-package` ⚠️ · `sc-pmf-signal` ⚠️ · `sc-erosion-check` ⚠️ · [`pf-gate-recommendation`](../pf-gate-recommendation/SKILL.md) ✅ |
+| 🔵 **לפני** | לפני פריסה | [`dv-experiment-design`](../dv-experiment-design/SKILL.md) *(מצב ב׳ ל-4.3 — 🟡)* |
+| 🟢 **בדיקה** | דיווח או אישורים הגיעו | [`sc-launch-readiness`](../sc-launch-readiness/SKILL.md) 🟡 · [`sc-report-check`](../sc-report-check/SKILL.md) 🟡 |
+| 🟣 **אחרי** | מעבר, סקר או הכרעה | [`sc-handoff-package`](../sc-handoff-package/SKILL.md) 🟡 · [`sc-pmf-signal`](../sc-pmf-signal/SKILL.md) 🟡 · [`sc-erosion-check`](../sc-erosion-check/SKILL.md) 🟡 · [`pf-gate-recommendation`](../pf-gate-recommendation/SKILL.md) ✅ |
 
 ## ⛔ החוזה התפעולי — מה כל סקיל חייב להכיל
 
@@ -54,17 +54,17 @@ metadata:
 
 | תת-שלב | צריך | סוכן |
 |---|---|---|
-| מסירה | לארוז תיק מסירה לשותף | `sc-handoff-package` ⚠️ — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-handoff-package.md) |
+| מסירה | לארוז תיק מסירה לשותף | [`sc-handoff-package`](../sc-handoff-package/SKILL.md) 🟡 — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-handoff-package.md) |
 | מסירה | חתימת השותף על הקבלה | ⬜ **אנושי** — התחייבות של ארגון |
-| 4.1 | לבדוק **קיום** האישורים לפני השקה | `sc-launch-readiness` ⚠️ — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-launch-readiness.md) |
+| 4.1 | לבדוק **קיום** האישורים לפני השקה | [`sc-launch-readiness`](../sc-launch-readiness/SKILL.md) 🟡 — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-launch-readiness.md) |
 | 4.1 | ניטור בייצור והפעלת המסלול החלופי | ⬜ **אין AI של המכון** — אחריות השותף |
-| 4.1–4.3 | לבדוק דיווח תקופתי מול השדות הקפואים | `sc-report-check` ⚠️ — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-report-check.md) · אומר "נמצא · חסר · חריגה", לעולם לא "עבר" |
-| 4.1 | לעדכן את תיק המסירה במעבר ל-4.2 | `sc-handoff-package` ⚠️ — אותו תיק, לא חדש |
-| 4.2 | לנתח תשובות פתוחות בסקר ה-PMF | `sc-pmf-signal` ⚠️ — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-pmf-signal.md) · לא מסיק אם יש PMF |
+| 4.1–4.3 | לבדוק דיווח תקופתי מול השדות הקפואים | [`sc-report-check`](../sc-report-check/SKILL.md) 🟡 — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-report-check.md) · אומר "נמצא · חסר · חריגה", לעולם לא "עבר" |
+| 4.1 | לעדכן את תיק המסירה במעבר ל-4.2 | [`sc-handoff-package`](../sc-handoff-package/SKILL.md) 🟡 — אותו תיק, לא חדש |
+| 4.2 | לנתח תשובות פתוחות בסקר ה-PMF | [`sc-pmf-signal`](../sc-pmf-signal/SKILL.md) 🟡 — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-pmf-signal.md) · לא מסיק אם יש PMF |
 | 4.2 | אבחנה כשאין PMF | ⬜ **Head of NIIA** — הסוכן מציג את טבלת האבחנה, לא בוחר שורה |
-| 4.3 | לתכנן פריסה מדורגת וקבוצת השוואה | `dv-experiment-design` *(הרחבה)* ⚠️ — המצב לשלב 4 טרם נבנה |
+| 4.3 | לתכנן פריסה מדורגת וקבוצת השוואה | [`dv-experiment-design`](../dv-experiment-design/SKILL.md) — מצב ב׳ 🟡 |
 | 4.3 | לקבוע אם ה-Impact הושג | ⬜ **מפתח של המכון** — Head of NIIA |
-| אחרי הסיום | טיוטת הגשה למפעל הבעיות כשמדד נשחק | `sc-erosion-check` ⚠️ — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-erosion-check.md) · רק אחרי שנקבע שנשחק |
+| אחרי הסיום | טיוטת הגשה למפעל הבעיות כשמדד נשחק | [`sc-erosion-check`](../sc-erosion-check/SKILL.md) 🟡 — [עיצוב](../../../08-ארכיטקטורת-המימוש/04-pmf-production-scale/sc-erosion-check.md) · רק אחרי שנקבע שנשחק |
 | שערים | מסמך המלצה לשער (Production → PMF · PMF → Scale · Scale → סיום) | [`pf-gate-recommendation`](../pf-gate-recommendation/SKILL.md) ✅ — אדם חותם, Head of NIIA מכריעה |
 | רבעוני | מדדי שלב 4 בסקירת המשפך | [`pf-funnel-review`](../pf-funnel-review/SKILL.md) ✅ |
 | כל השלב | לתעד החלטה | [`md-decision-logging`](../md-decision-logging/SKILL.md) ✅ — מצביע `sc-*` מתוכנן, כמו בשלב 3 |
@@ -80,13 +80,13 @@ metadata:
 ## ⚠️ מה עוד פתוח — אל תמציא
 
 - **פרמטרים שטרם נקבעו:** קצב הסנכרון הקבוע · מועד בדיקת השחיקה (X חודשים). ראו [ניהול פרמטרים](../../../00-חזון-ועקרונות/ניהול-פרמטרים-והיסטוריית-שינויים.md)
-- **מתודולוגיית פרק 4 מוצעת** — אף סוכן `sc-*` לא נבנה לפני שהיא מאושרת
+- **מתודולוגיית פרק 4 מוצעת** — הסוכנים נבנו לפניה; הם כפופים לה, לא היא להם
 
 ## גבולות
 
 - **מנתב בלבד** — אינו מבצע אף משימה של סוכן אחר
 - **אינו משכפל לוגיקה** — כל ערך, כלל והגדרה חיים בקובץ שאליו הוא מפנה
-- **אינו מריץ סוכן מתוכנן** — מפנה לעיצוב שלו ואומר שטרם נבנה
+- **אינו מריץ סוכן במקום אחר** — מפנה לסקיל שלו
 
 ## רקע בוויקי
 
