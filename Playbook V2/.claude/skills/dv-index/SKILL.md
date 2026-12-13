@@ -5,7 +5,7 @@ metadata:
   archetype: מצביע
   stage: 03-mvp-poc
   role: index
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # MVP ו-POV — מפת סוכנים ונקודת כניסה
@@ -70,7 +70,7 @@ metadata:
 | 3.2 | לבדוק שאלת MVP (5 מבחנים) | [`dv-mvp-question-check`](../dv-mvp-question-check/SKILL.md) |
 | 3.2 | לנסח Architecture Doc | [`dv-architecture-drafting`](../dv-architecture-drafting/SKILL.md) |
 | 3.2 | לבדוק Architecture Doc (7 מבחנים) | [`dv-architecture-review`](../dv-architecture-review/SKILL.md) |
-| 3.3 | למלא מראש מפת דרכים (שלבים 0-4 × 12 מרכיבים) | [`dv-roadmap-drafting`](../dv-roadmap-drafting/SKILL.md) |
+| 3.3 | למלא מראש מפת דרכים (שלבים 0-4 × 13 מרכיבים) | [`dv-roadmap-drafting`](../dv-roadmap-drafting/SKILL.md) |
 | 3.3 | לבדוק מפת דרכים (6 מבחנים) | [`dv-roadmap-check`](../dv-roadmap-check/SKILL.md) — ההסכמה של כל השותפים ⬜ אנושית |
 | 3.4 | לנסח מבנה ניסוי POV — **בתחילת 3.4**, לפני הבנייה | [`dv-experiment-design`](../dv-experiment-design/SKILL.md) |
 | 3.4 | לבנות את ה-MVP | ⬜ **אין סוכן** — הבנייה אנושית (הנחה 3) |

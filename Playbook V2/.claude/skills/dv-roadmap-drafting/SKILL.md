@@ -1,13 +1,13 @@
 ---
 name: dv-roadmap-drafting
-description: "ממלא מראש את מפת הדרכים — מטריצה של שלבי מוצר 0-4 מול 12 מרכיבי אפיון — מכל מה שכבר נצבר ומהמסלול שפרק 4 מגדיר: MVP → Production → PMF → Scale for Impact. Use in roadmap & GTM (stage 3.3) after the architecture is adopted, to pre-fill the full roadmap so the team judges instead of copies. Hebrew triggers: מפת דרכים, Roadmap, 12 מרכיבים, שלבי מוצר, GTM, אבני דרך, תוכנית עבודה, Production, PMF, Scale. Stage 0 is the POV (frozen MVP); stage 4 is Scale for Impact; stages 1-3 are team-defined and must include Production then PMF per chapter 4; Impact metrics are copied from the problem definition, never redefined."
+description: "ממלא מראש את מפת הדרכים — מטריצה של שלבי מוצר 0-4 מול 13 מרכיבי אפיון — מכל מה שכבר נצבר ומהמסלול שפרק 4 מגדיר: MVP → Production → PMF → Scale for Impact. Use in roadmap & GTM (stage 3.3) after the architecture is adopted, to pre-fill the full roadmap so the team judges instead of copies. Hebrew triggers: מפת דרכים, Roadmap, 13 מרכיבים, שלבי מוצר, GTM, אבני דרך, תוכנית עבודה, Production, PMF, Scale. Stage 0 is the POV (frozen MVP); stage 4 is Scale for Impact; stages 1-3 are team-defined and must include Production then PMF per chapter 4; Impact metrics are copied from the problem definition, never redefined."
 metadata:
   stage: 03-mvp-poc
   substage: "3.3"
   mode: לפני
   archetype: ניסוח
   raci: R
-  version: 1.1.1
+  version: 1.2.0
 ---
 
 # מנסח מפת הדרכים
@@ -55,7 +55,7 @@ metadata:
 
 | מה | איפה |
 |---|---|
-| **התבנית** — 12 המרכיבים ושאלות ההכוונה | [3.3 § טמפלייט](../../../03-mvp-poc/03-מפת-הדרכים-ו-gtm.md) — **קיימת שם, לא משוכפלת** |
+| **התבנית** — 13 המרכיבים ושאלות ההכוונה | [3.3 § טמפלייט](../../../03-mvp-poc/03-מפת-הדרכים-ו-gtm.md) — **קיימת שם, לא משוכפלת** |
 | ⭐ **המסלול אחרי ה-MVP** — Production · PMF · Scale: מטרה, פעילויות, קריטריון מעבר לכל אחד | [פרק 4](../../../04-pmf-production-scale/README.md) |
 | תבנית מדידת PMF · תבנית מדידת Impact | שם |
 
@@ -72,8 +72,8 @@ metadata:
 ## התהליך — 8 צעדים (ארכיטיפ הניסוח)
 
 ```
-- [ ] 1. טען את התבנית מפרק 3 — 12 שורות × 5 שלבים
-- [ ] 2. שלב 0 — העתק את ה-MVP · 12 תאים · קפוא
+- [ ] 1. טען את התבנית מפרק 3 — 13 שורות × 5 שלבים
+- [ ] 2. שלב 0 — העתק את ה-MVP · 13 תאים · קפוא
 - [ ] 3. שלבים 1-3 — הצע חלוקה (מסומנת "הצעה"): Production ואחריו PMF, עם המבנה מפרק 4: שם · מטרה · הצלחה · קריטריון מעבר
 - [ ] 4. שלב 4 = Scale for Impact — המבנה מפרק 4 § ג
 - [ ] 5. שלבים 1-4 — תכולה מ"נדחה" בקונספט · טכנולוגיה מסעיף 7 · הצעת ערך מהחזון המלא
@@ -90,10 +90,11 @@ metadata:
 **5 · תכולה והצעת ערך.** "נדחה לשלבים הבאים" מהקונספט → הסוכן **מציע** באיזה שלב כל רכיב, מסומן "הצעה". הצעת הערך בשלב 4 = **החזון המלא מהקנבס** — לא תת-הקבוצה של ה-MVP.
 **6 · מדדי Impact.** ⛔ מועתקים ממדד ההצלחה של מסמך הגדרת הבעיה (Baseline + יעד + אופן מדידה). פרק 4 אוסר להגדיר חדשים. **אם המדד במסמך ההגדרה אינו מדיד — הסוכן מסמן, לא מתקן.**
 **משכים.** פרק 4 לא נותן משכים לשלבים 1-4 — "ממתין לצוות".
+**מרכיב 13 · קריטריון מעבר ומה קורה כשלא עומדים בו.** ⭐ *(מוצע, 1.2.0)* לכל שלב הסוכן **מצטט** את הכלל שהתבנית מפנה אליו — שלב 0 מ-3.5, Production מ-4.1, PMF מטבלת "לפי המבחן שנכשל" ב-3.3, Scale מ-4.3 — ומסמן "מקור". לא מנסח כלל משלו. בשלב ביניים נוסף: "ממתין לצוות".
 
 ## פלט
 
-מטריצת 12×5 לפי [התבנית](../../../03-mvp-poc/03-מפת-הדרכים-ו-gtm.md) — כל תא: תוכן + מקור, או "ממתין לצוות". מסומן טיוטה.
+מטריצת 13×5 לפי [התבנית](../../../03-mvp-poc/03-מפת-הדרכים-ו-gtm.md) — כל תא: תוכן + מקור, או "ממתין לצוות". מסומן טיוטה.
 
 **ובנוסף:** בלוק `roadmap` בכרטיס המיזם — `stages_defined`, `agreed_by: []` (⬜ אדם).
 
@@ -104,6 +105,7 @@ metadata:
 - [ ] שלבים 1-3 — כוללים Production ואחריו PMF; מטרה · הצלחה · קריטריון מעבר מפרק 4, מועתקים; החלוקה מסומנת "הצעה"
 - [ ] Production — ארבעת הממדים מופיעים; כל סף "ממתין לצוות" או מקור — לא מספר שהסוכן המציא
 - [ ] שלב 4 = Scale for Impact
+- [ ] מרכיב 13 בכל שלב — מצוטט מהכלל שהתבנית מפנה אליו, או "ממתין לצוות" בשלב ביניים נוסף
 - [ ] שלב 4, מדדים = מדד ההצלחה ממסמך ההגדרה — ללא שינוי
 - [ ] כל תא: מקור / הצעה / ממתין לצוות — אף תא ריק סתם
 - [ ] כל הצעת פיזור תכולה מסומנת "הצעה"
