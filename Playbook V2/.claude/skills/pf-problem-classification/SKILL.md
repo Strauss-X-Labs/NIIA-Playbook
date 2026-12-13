@@ -7,7 +7,7 @@ metadata:
   mode: לפני
   raci: R
   status: חדש
-  version: 1.1.0
+  version: 1.1.1
 ---
 
 # סוכן סט-סיווג
@@ -63,7 +63,7 @@ metadata:
 
 ## שרשור
 
-**לפניו:** [`pf-content-analysis`](../pf-content-analysis/SKILL.md)
+**לפניו:** [`pf-content-analysis`](../pf-content-analysis/SKILL.md) · הגשת צוות (מקור 30): [`pf-manual-problem-validation`](../pf-manual-problem-validation/SKILL.md) *(מוצע)* — מפת הראיות שלו עוברת לשדה "ראיות ממקורות" בכרטיס הטיוטה
 **אחריו (חדש):** [`pf-threshold-gate`](../pf-threshold-gate/SKILL.md)
 **אחריו (עדכון):** [`pf-score-refresh`](../pf-score-refresh/SKILL.md) (C)
 **אחריו (התאמה לכרטיס שנפסל):** הצעה לבחינה מחדש → Head of NIIA; אם אושר — [`pf-threshold-gate`](../pf-threshold-gate/SKILL.md) משער 0, או [`pf-score-refresh`](../pf-score-refresh/SKILL.md) לבעיה שעברה את השערים

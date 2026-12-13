@@ -1,6 +1,6 @@
 # עיצוב `sc-handoff-package` · תיק המסירה לשותף
 
-> 🟡 **מוצע — 09.12.2026.** נקודת הכניסה של שלב 4. **עוד לא נבנה SKILL.** ארכיטיפ: 📊 [ריכוז](../00-חוזה-הסוכן.md). אותו שלד כמו [`pf-handoff-package`](../../.claude/skills/pf-handoff-package/SKILL.md), עם מקבל אחר ותוכן אחר.
+> 🟡 **מוצע — 09.12.2026.** נקודת הכניסה של שלב 4. **SKILL נבנה 13.12.2026 (מוצע):** [`sc-handoff-package`](../../.claude/skills/sc-handoff-package/SKILL.md). הבדיקה העיוורת — עדיין לא רצה. ארכיטיפ: 📊 [ריכוז](../00-חוזה-הסוכן.md). אותו שלד כמו [`pf-handoff-package`](../../.claude/skills/pf-handoff-package/SKILL.md), עם מקבל אחר ותוכן אחר.
 
 ## תרגום אנושי (3 משפטים)
 

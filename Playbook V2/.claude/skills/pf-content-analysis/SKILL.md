@@ -7,7 +7,7 @@ metadata:
   mode: לפני
   raci: R
   status: חדש
-  version: 1.1.0
+  version: 1.1.1
 ---
 
 # סוכן תוכן
@@ -70,7 +70,7 @@ metadata:
 ## שרשור
 
 **לפניו:** [`pf-source-scanning`](../pf-source-scanning/SKILL.md)
-**אחריו:** [`pf-problem-classification`](../pf-problem-classification/SKILL.md)
+**אחריו:** [`pf-problem-classification`](../pf-problem-classification/SKILL.md) · הגשת צוות (מקור 30): קודם [`pf-manual-problem-validation`](../pf-manual-problem-validation/SKILL.md) *(מוצע)*
 **תיעוד:** [`pf-decision-logging`](../pf-decision-logging/SKILL.md)
 
 ## רקע בוויקי
