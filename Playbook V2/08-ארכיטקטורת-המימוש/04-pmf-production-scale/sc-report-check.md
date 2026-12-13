@@ -24,7 +24,7 @@
 בדיקות — כל אחת עצמאית (FinOps: אפשר להריץ אחת)
    ב1  סנכרון       synced_at מול הרצפה · חריגי סנכרון רשומים               כל תת-שלב
    ב2  מדד = מדד    כל metric בדיווח קיים ב-*_frozen                        כל תת-שלב
-   ב3  ארבעה ממדים  כל ממד מול production_criteria_frozen · "כמעט" = חריגה   4.1
+   ב3  ארבעה ממדים  כל ממד מול production_criteria_frozen · "כמעט" = חריגה · + מדדים ייעודיים עם gating   4.1
    ב4  שני מבחנים   משתמש ומוסדי בנפרד מול pmf_targets_frozen               4.2
    ב5  Impact       מול impact_baseline_frozen · claim: נגרם / נמדד         4.3
    ב6  AI ומסלול חלופי  ביצועים מול ה-Evaluation · הפעלות                   כל תת-שלב
